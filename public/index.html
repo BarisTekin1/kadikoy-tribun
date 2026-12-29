@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Kadıköy Tribün</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Karakterini yarat, Kadıköy'de tribüne gir, marş başlat, koreografi aç, sohbet et, penaltı kullan.">
+<meta name="theme-color" content="#0d1f57">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>addEventListener("error",e=>{const y=document.getElementById("yukleniyor");if(y)y.textContent="Stat yüklenemedi. İnternet bağlantını ve WebGL desteğini kontrol edip sayfayı yenile."},true)</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+</head><body class="giris">
+<canvas id="sahne" aria-label="3D stadyum"></canvas>
+<header id="marka"><h1>Kadıköy Tribün</h1><p id="slogan">Yerini al, atkını aç, marşı sen başlat.</p></header>
+<form id="form" autocomplete="off">
+  <h2>Karakterini oluştur</h2>
+  <label for="ad">Adın</label><input id="ad" aria-label="Adın" maxlength="18" placeholder="Diğer taraftarlar görecek">
+  <div id="sekmeler" role="tablist"></div><div id="secim"></div>
+  <div class="alt"><button type="button" id="rastgele">Rastgele</button><button id="gir" class="ana">Tribüne gir</button></div>
+  <p class="not">Adını ve sohbette yazdıklarını içerideki herkes görür. Bu bir taraftar projesidir, Fenerbahçe Spor Kulübü'nün resmî sitesi değildir. <button type="button" id="kuralAc" class="link">Kurallar ve gizlilik</button></p>
+</form>
+<div id="oyun" hidden>
+  <div id="ust"><b id="nerede"></b><span id="skor"></span><span id="kisi"></span></div>
+  <div id="soz" aria-live="polite"></div><div id="bildirim" role="status"></div>
+  <button id="kullan" hidden></button>
+  <section id="sohbet"><ol id="mesajlar"></ol><form id="sForm"><input id="sMetin" maxlength="160" placeholder="Tribüne yaz" aria-label="Mesaj"><button>Gönder</button></form></section>
+  <div id="panel" hidden></div>
+  <nav id="bar"></nav>
+  <div id="cubuk"><i></i></div><button id="zipla">Zıpla</button>
+  <div id="hs"><span id="hSkor"></span><b id="hSure"></b><button id="hCik">Maçtan çık</button></div>
+  <div id="hAlt"><p id="hIpucu"></p><div id="hGuc"><i></i></div></div>
+  <div id="hDug"><button id="hPas">Pas</button><button id="hSut" class="ana">Şut</button></div>
+  <div id="gecis"></div>
+  <div id="pen" hidden><b id="penSkor"></b><p>Nişan al, basılı tut, bırakınca şut</p><div id="guc"><i></i></div><button id="penCik">Bırak</button></div>
+</div>
+<dialog id="kural"><h2>Kurallar ve gizlilik</h2>
+<p>Rakibe, birbirine ve hiçbir gruba hakaret etme. Özel bilgi paylaşma. Meşale burada serbest, gerçek statta yasak ve tehlikeli.</p>
+<p>Adın, karakterin, konumun ve mesajların odadakilere gider. Sunucu son 40 mesajı yalnızca bellekte tutar, kapanınca silinir. Anket oyların, tarayıcındaki rastgele bir anahtarın özetiyle, adın olmadan sunucuda saklanır. Karakterin, görevlerin ve rozetlerin bu tarayıcıda durur. Üç boyut kütüphanesi jsDelivr'dan, yazı tipi Google Fonts'tan yüklenir.</p>
+<div class="alt"><button id="sil">Kaydımı ve oylarımı sil</button><button class="ana" id="kuralKapat">Tamam</button></div></dialog>
+<dialog id="fotoKutu"><img id="fotoImg" alt="Tribün fotoğrafın"><div class="alt"><button id="fotoKapat">Kapat</button><a id="indir" class="ana" download="kadikoy-tribun.jpg">İndir</a></div></dialog>
+<p id="yukleniyor">Stat hazırlanıyor…</p>
+<script type="module" src="js/ana.js"></script>
+</body></html>

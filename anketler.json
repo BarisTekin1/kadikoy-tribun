@@ -1,0 +1,7 @@
+[
+  {"id": "baskan", "soru": "Sonraki seçimde kim başkan olur?", "secenekler": ["Aziz Yıldırım", "Acun Ilıcalı", "Hakan Safi", "Barış Göktürk"]},
+  {"id": "maltepe", "soru": "Stat Maltepe'ye taşınmalı mı?", "secenekler": ["Evet", "Hayır"]},
+  {"id": "forma", "soru": "Dolaptaki en güzel forma hangisi?", "secenekler": ["120. Yıl", "100. Yıl çubuklu", "Şampiyon 95-96", "Çubuklu 23-24", "Turkuaz"]},
+  {"id": "tribun", "soru": "Maç en güzel hangi tribünden izlenir?", "secenekler": ["Fenerium", "Migros", "Maraton", "Okul"]},
+  {"id": "macgunu", "soru": "Maç gününün en güzel anı hangisi?", "secenekler": ["Stada yürüyüş", "Takımların sahaya çıkışı", "Atkıların kalktığı an", "Son dakika golü"]}
+]

@@ -1,0 +1,1 @@
+# Ek paket gerekmez; bu dosya Render projeyi Python olarak tanısın diye duruyor.
